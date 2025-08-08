@@ -104,11 +104,76 @@ console.log("========================================");
 console.log("📃 CAPÍTULO 2 — A BATALHA");
 console.log("========================================");
 
-//BOSS
-let BossNome = "Barão SwingBlade"
-let Bossvida = 200
-let BossAtaque = 150
-let BossDefesa = 35
-
+console.log("")
 console.log(`${nome}, empunhando seu ${NOME_ARMA2}, chega ao local do desafio.`)
 console.log(`ele prepara seu taco e joga a bolinha com toda força, fazendo com que a bolinha chegue a 3 metros`)
+console.log(`Happy consegue quebrar seu taco de golf, e sai correndo para seu ponto para comprar outro taco.`)
+
+console.log("")
+let valorTacoNovo2 = 100
+
+if (ouro >= valorTacoNovo2) {
+  console.log("saldo inicial", ouro);
+  console.log("Oba, taco comprada com sucesso");
+  ouro -= valorTacoNovo2;
+  console.log("Saldo final", ouro);
+} else {
+  let diferenca = valorTacoNovo2 - ouro;
+  console.log(
+    `Oie pobrinho, sem saldo HA HA! falta ${diferenca} para comprar a espada`
+  );
+}
+
+console.log("")
+console.log(`a próxima tacada é do boss! e ele acerta bem em cheio a bolinha de happy, que consequentemente entra no buraco certinho!`)
+console.log(`ESTÁ 1 x 0 para gilmore, fazendo com que ele fique na frente do SwingBlade!`)
+console.log(`a história se repete, e swingblade é eliminado por gilmore após em um ataque de raiva agredir seu ajudante, e triste, sai correndo do campo.`)
+console.log("")
+console.log(`========================================`)
+console.log("📃 CAPÍTULO 3 — A SEMIFINAL");
+console.log("========================================");
+console.log("")
+
+const NOME_OPONENTE3 = "Hazel"
+const DANO_OPONENTE3 = 50
+const XP_GANHA_3 = 300
+let bolaIncandescente = true
+vida -= DANO_OPONENTE3
+
+console.log(`para esse penúltimo jogo, happy com seu novo taco batalhará contra Hazel.`)
+console.log(`Gilmore sofre com calor e perde ${DANO_OPONENTE3} de vida. vida atual ${vida}`)
+console.log(`furioso, ele revida com uma bola certeira no buraco, mas tudo dependerá de seu nível!`)
+console.log("")
+
+let forcaDoAtaque = DANO_BASE2 + nivel
+let resultado;
+
+if (forcaDoAtaque >= 250) {
+  resultado = "esmagadora";
+  xp += XP_GANHA_3 + 100;
+} else if (forcaDoAtaque >= 180) {
+  resultado = "complicado";
+  xp +=XP_GANHA_3;
+} else {
+  resultado = "beeem dificil"
+  vida -= 50;
+  xp += XP_GANHA_3
+}
+
+console.log(`com o ataque simplesmente Happy HUMILHA o ${NOME_OPONENTE3} com o resultado sendo ${resultado}`)
+console.log(`Happy ganha ${XP_GANHA_3} nessa batalha, esperando para ser chamado para o proximo oponente!`)
+
+console.log("")
+console.log("========================================")
+console.log("CAMPEÃO DA SEMI! ⭐")
+console.log("========================================")
+console.log("")
+
+console.log(`Com a semi nas costas, agora ele espera a final!`)
+console.log(`Gilmore ganhou a maior parte dos campeonatos, e agora está indo para a fase final para ganhar 1000 moedas de ouro.`)
+console.log(`Derrotados:
+  Tiger Woods;
+  Equipe MAXI;
+  SwingBlade;
+  Hazel`)
+  console.log("continua...")
