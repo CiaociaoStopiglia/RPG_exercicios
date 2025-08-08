@@ -160,7 +160,8 @@ if (forcaDoAtaque >= 250) {
   xp += XP_GANHA_3
 }
 
-console.log(`com o ataque simplesmente Happy HUMILHA o ${NOME_OPONENTE3} com o resultado sendo ${resultado}`)
+console.log(`com o ataque simplesmente Happy HUMILH
+  A o ${NOME_OPONENTE3} com o resultado sendo ${resultado}`)
 console.log(`Happy ganha ${XP_GANHA_3} nessa batalha, esperando para ser chamado para o proximo oponente!`)
 
 console.log("")
@@ -177,3 +178,43 @@ console.log(`Derrotados:
   SwingBlade;
   Hazel`)
   console.log("continua...")
+
+  console.log("")
+  console.log("=====================================")
+  console.log("CAPITULO 4 - A MASMORRA")
+  console.log("=====================================")
+  console.log("")
+
+let inventario = [
+  "Taco Touflex 311 RUDER",
+  "Bola de golfe mítica",
+  "Poção de vida menor",
+];
+
+console.log(`inventário de ${nome} ao entrar na masmorra: ${inventario.join(", ")}.`);
+console.log("")
+console.log(`${nome} entra na masmorra para lutar sua final.`)
+console.log("achando que estavas sós, uma equipe de goblins entram na masmorra")
+
+let inimigos = ["Goblin Aroldo", "Goblin Malférico", "Goblin Beraldo"]
+let danoTotalInimigos = 0
+
+console.log(`Happy em confronto com ${inimigos.length}, sendo eles ${inimigos.join(", ")}`)
+
+for (let i = 0; i < inimigos.length; i++) {
+  let danoDoInimigo = Math.floor(Math.random() * 20) + 1;
+  danoTotalInimigos += danoDoInimigo;
+  console.log(`${nome} usa seu taco e derrota o ${inimigos[i]}! Mas sofre ${danoDoInimigo} de dano.`)
+}
+
+vida -= danoTotalInimigos;
+console.log("")
+console.log(`Happy consegue derrotar todos, mas sofre ${danoTotalInimigos} tendo como resto ${vida} total!`)
+
+console.log("O boss final foi derrotado por gilmore.")
+console.log("Happy passa para a casa após todos os boss serem derrotados, e agora pode ficar com mais 1000 de ouro no teu saldo!")
+
+ouro += 1000
+
+console.log(`${nome} ganhou 1000 de ouro, resultando agora com ${ouro}!`)
+console.log(`FIM!`)
